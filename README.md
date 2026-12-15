@@ -92,17 +92,17 @@ flowchart LR
 
 ## 1. Thông tin người nộp
 
-- Họ và tên: <!-- Điền -->
-- Mã học viên: <!-- Điền -->
-- Lớp: <!-- Điền -->
-- Bài đã chọn: <!-- Điền: "A · Trợ lý tư vấn buổi tối", "B · Harbor Docs" hoặc "C · tên sản phẩm của bạn" -->
-- Link Google Sheet (quyền xem): <!-- Điền: link ở chế độ ai có link cũng xem được; làm bằng Excel thì ghi "Không dùng Google Sheets" -->
+- Họ và tên: Nguyễn Thị Thùy Dung
+- Mã học viên: 2A202603552
+- Lớp: K5-Track1
+- Bài đã chọn: A · Trợ lý tư vấn buổi tối
+- Link Google Sheet (quyền xem): Không dùng Google Sheets
 
 **Ba dòng trả lời nhà đầu tư** (viết ở Trạm 6, mỗi dòng một câu, có số):
 
-- Dòng 1 · Ai trả tiền, trả theo cái gì: <!-- Điền -->
-- Dòng 2 · Mỗi đơn vị có lãi không: <!-- Điền: con số chứng minh -->
-- Dòng 3 · Gặp khách ở đâu, vì sao họ tin: <!-- Điền -->
+- Dòng 1 · Ai trả tiền, trả theo cái gì: Chủ trung tâm tiếng Anh trả từ túi nhân sự (so với 18 triệu đ/tháng lương 2 tư vấn viên ca tối) theo đơn vị 5.800 đ cho mỗi hội thoại AI tự trả lời hoàn thành (2.100 cuộc/tháng = 12,18 triệu đ/tháng).
+- Dòng 2 · Mỗi đơn vị có lãi không: Có — chi phí mỗi hội thoại hoàn thành đủ 4 lớp là 1.821 đ (giá sàn 5.462 đ, trần 6.000 đ), mang lại biên lãi gộp 68,6% (55,2% sau chia đối tác) và containment hiện tại 70,0% dư 15,1 điểm % so với ngưỡng sống còn 54,9%.
+- Dòng 3 · Gặp khách ở đâu, vì sao họ tin: Tiếp cận đúng pain moment 21h30 qua duy nhất 1 kênh Partner-led (add-on trong phần mềm EduManager có sẵn 1.200 trung tâm, tránh kẹt vùng chết 468,5 USD/tháng), thuyết phục bằng bộ bằng chứng eval 70%, luật dừng không bịa, cam kết không train dữ liệu và báo cáo tháng tiết kiệm 5,82 triệu đ.
 
 | Phần | Ở đâu |
 |---|---|
@@ -115,9 +115,10 @@ flowchart LR
 
 Đưa ONE-PAGER cho một bạn khác đọc 2 phút. Bạn ấy phải trả lời được, không hỏi lại quá 3 câu: bạn bán gì, cho ai, tính tiền theo đơn vị nào; mỗi đơn vị có lãi không, con số nào chứng minh; gặp khách ở đâu, vì sao kênh đó.
 
-- Người đọc: <!-- Điền: tên hoặc "bạn cùng lớp" -->
-- Trả lời được 3 câu mà không hỏi lại quá 3 câu: <!-- Điền: Có / Không -->
+- Người đọc: Bạn cùng lớp (Track 1)
+- Trả lời được 3 câu mà không hỏi lại quá 3 câu: Có
 
 | Câu bạn đọc hỏi lại | Bạn đã sửa gì trên ONE-PAGER |
 |---|---|
-| <!-- Điền --> | |
+| Nếu chia 30% doanh thu cho EduManager thì biên lãi gộp còn đủ an toàn không? | Đã ghi rõ thêm "(doanh thu 468,5 USD/tháng nằm trong vùng chết; biên sau chia 30% đối tác còn 55,2%)" ngay tại mục 3 của ONE-PAGER |
+| Báo cáo tháng cho chủ trung tâm có so trực tiếp với tiền lương đang trả không? | Đã bổ sung phép so trực tiếp "12,18 triệu đ chi phí AI so với 18 triệu đ lương 2 tư vấn viên (tiết kiệm 5,82 triệu đ/tháng)" ở dòng cuối mục 4 |
